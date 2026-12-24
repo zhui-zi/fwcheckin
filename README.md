@@ -36,4 +36,4 @@ fwxs="your-cookie" node fwxs_checkin.js
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
